@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search Tamil movies, Tamil dubbed releases, actors, directors, and years on Beast Movies, a streaming platform for Tamil Nadu people.">
+    <meta name="keywords" content="Tamil movies search, Tamil Nadu people, streaming platform, Tamil cinema search, Tamil dubbed movies">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="IN-TN">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Search Tamil Movies - Beast Movies">
+    <meta property="og:description" content="Find Tamil movies by title, cast, director, year, language, or category.">
+    <meta property="og:image" content="images/Couple.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#05060f">
+    <title>Search Tamil Movies - Beast Movies</title>
+    <link rel="stylesheet" href="./src/main.css">
+    <script src="./src/main.js" defer></script>
+</head>
+<body data-page="search" data-root="./">
+    <div class="page">
+        <header class="site-header">
+            <div class="header-inner">
+                <button class="icon-button menu-button" type="button" data-nav-open aria-label="Open navigation"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg></button>
+                <a class="brand" href="index.html"><span class="brand-mark">BM</span><span class="brand-copy"><span class="brand-name">Beast Movies</span><span class="brand-sub">Search</span></span></a>
+                <nav class="desktop-nav" aria-label="Primary navigation">
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="search.html" data-nav-link>Search</a>
+                    <a href="years.html" data-nav-link>Years</a>
+                    <a href="admin/index.html">Admin</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="mobile-drawer" data-mobile-drawer>
+            <div class="drawer-panel">
+                <div class="drawer-top">
+                    <a class="brand" href="index.html"><span class="brand-mark">BM</span><span class="brand-copy"><span class="brand-name">Beast Movies</span></span></a>
+                    <button class="icon-button" type="button" data-nav-close aria-label="Close navigation"><svg viewBox="0 0 24 24"><path d="m18.3 5.71-1.41-1.42L12 9.17 7.11 4.29 5.7 5.71 10.59 10.6 5.7 15.49l1.41 1.42L12 12.01l4.89 4.9 1.41-1.42-4.89-4.89 4.89-4.89Z"/></svg></button>
+                </div>
+                <nav class="drawer-links" aria-label="Mobile navigation">
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="search.html" data-nav-link>Search</a>
+                    <a href="years.html" data-nav-link>Years</a>
+                    <a href="admin/index.html">Admin</a>
+                </nav>
+            </div>
+        </div>
+
+        <main class="main-shell" data-error-mount>
+            <section class="page-hero">
+                <div>
+                    <p class="eyebrow">Find a title</p>
+                    <h1 class="page-title">Search Beast Movies</h1>
+                    <p class="page-copy">Filter by name, cast, director, year, language, or category.</p>
+                </div>
+                <div class="result-meta" id="searchCount">0 results</div>
+            </section>
+
+            <section class="search-panel" aria-label="Movie search filters">
+                <input class="field" id="searchInput" type="search" placeholder="Search movie, cast, director...">
+                <select class="field" id="yearFilter" aria-label="Filter by year"></select>
+                <select class="field" id="categoryFilter" aria-label="Filter by category"></select>
+            </section>
+
+            <section class="movie-grid" id="searchResults"></section>
+        </main>
+    </div>
+</body>
+</html>

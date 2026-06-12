@@ -1,0 +1,27 @@
+[
+  {
+    "image": "./src/Slide-Img/Tere Ishk Mein.jpg",
+    "link": "watch.html?reward=23"
+  },
+  {
+    "image": "./src/Slide-Img/Captain Hook The Cursed Tides.jpg",
+    "link": "watch.html?reward=15"
+  },
+  {
+    "image": "./src/Slide-Img/IPL.jpeg",
+    "link": "watch.html?reward=22"
+  },
+  {
+    "image": "./src/Slide-Img/Return to The Jurassic.webp",
+    "link": "watch.html?reward=12"
+  },
+  {
+    "image": "./src/Slide-Img/sirai.png",
+    "link": "watch.html?reward=25"
+  }
+  ,
+  {
+    "image": "./src/Slide-Img/Dust Bunny.webp",
+    "link": "watch.html?reward=14"
+  }
+]

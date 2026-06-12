@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Watch Tamil movies and dubbed cinema on Beast Movies, a local-first streaming platform for Tamil Nadu people.">
+    <meta name="keywords" content="Tamil movies, Tamil Nadu people, streaming platform, watch Tamil movies, Tamil cinema">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="IN-TN">
+    <meta property="og:type" content="video.movie">
+    <meta property="og:title" content="Watch Tamil Movies - Beast Movies">
+    <meta property="og:description" content="Stream Tamil movies and Tamil dubbed cinema with fast browsing and clean watch pages.">
+    <meta property="og:image" content="images/Couple.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Watch Tamil Movies - Beast Movies">
+    <meta name="twitter:description" content="A Tamil movies streaming platform for Tamil Nadu people.">
+    <meta name="theme-color" content="#05060f">
+    <title>Watch - Beast Movies</title>
+    <link rel="stylesheet" href="./src/main.css">
+    <script src="./src/main.js" defer></script>
+</head>
+<body data-page="watch" data-root="./">
+    <div class="page">
+        <header class="site-header">
+            <div class="header-inner">
+                <button class="icon-button menu-button" type="button" data-nav-open aria-label="Open navigation"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg></button>
+                <a class="brand" href="index.html"><span class="brand-mark">BM</span><span class="brand-copy"><span class="brand-name">Beast Movies</span><span class="brand-sub">Watch</span></span></a>
+                <nav class="desktop-nav" aria-label="Primary navigation">
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="search.html" data-nav-link>Search</a>
+                    <a href="years.html" data-nav-link>Years</a>
+                    <a href="admin/index.html">Admin</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="icon-button" href="search.html" aria-label="Search movies"><svg viewBox="0 0 24 24"><path d="M9.5 3a6.5 6.5 0 0 1 5.17 10.44l.33.33h1l5 4.99L19.49 20l-4.99-5v-1l-.33-.33A6.5 6.5 0 1 1 9.5 3m0 2a4.5 4.5 0 1 0 0 9a4.5 4.5 0 0 0 0-9Z"/></svg></a>
+                </div>
+            </div>
+        </header>
+
+        <div class="mobile-drawer" data-mobile-drawer>
+            <div class="drawer-panel">
+                <div class="drawer-top">
+                    <a class="brand" href="index.html"><span class="brand-mark">BM</span><span class="brand-copy"><span class="brand-name">Beast Movies</span></span></a>
+                    <button class="icon-button" type="button" data-nav-close aria-label="Close navigation"><svg viewBox="0 0 24 24"><path d="m18.3 5.71-1.41-1.42L12 9.17 7.11 4.29 5.7 5.71 10.59 10.6 5.7 15.49l1.41 1.42L12 12.01l4.89 4.9 1.41-1.42-4.89-4.89 4.89-4.89Z"/></svg></button>
+                </div>
+                <nav class="drawer-links" aria-label="Mobile navigation">
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="search.html" data-nav-link>Search</a>
+                    <a href="years.html" data-nav-link>Years</a>
+                    
+                </nav>
+            </div>
+        </div>
+
+        <main data-error-mount>
+            <section class="watch-backdrop" id="watchMount"></section>
+            <section class="watch-panel" id="watchDetails"></section>
+        </main>
+    </div>
+</body>
+</html>

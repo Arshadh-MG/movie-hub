@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beast Movies - Stream Cinema</title>
+    <link rel="stylesheet" href="./src/main.css">
+    <script src="./src/main.js" defer></script>
+</head>
+<body data-page="home" data-root="./">
+    <div class="page">
+        <header class="site-header">
+            <div class="header-inner">
+                <button class="icon-button menu-button" type="button" data-nav-open aria-label="Open navigation">
+                    <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+                </button>
+                <a class="brand" href="index.html" aria-label="Beast Movies home">
+                    <span class="brand-mark">BM</span>
+                    <span class="brand-copy">
+                        <span class="brand-name">Beast Movies</span>
+                        <span class="brand-sub">Cinema Hub</span>
+                    </span>
+                </a>
+                <nav class="desktop-nav" aria-label="Primary navigation">
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="search.html" data-nav-link>Search</a>
+                    <a href="years.html" data-nav-link>Years</a>
+                    <a href="admin/index.html">Admin</a>
+                </nav>
+                <div class="header-actions">
+                    <a class="icon-button" href="search.html" aria-label="Search movies">
+                        <svg viewBox="0 0 24 24"><path d="M9.5 3a6.5 6.5 0 0 1 5.17 10.44l.33.33h1l5 4.99L19.49 20l-4.99-5v-1l-.33-.33A6.5 6.5 0 1 1 9.5 3m0 2a4.5 4.5 0 1 0 0 9a4.5 4.5 0 0 0 0-9Z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <div class="mobile-drawer" data-mobile-drawer>
+            <div class="drawer-panel">
+                <div class="drawer-top">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">BM</span>
+                        <span class="brand-copy"><span class="brand-name">Beast Movies</span></span>
+                    </a>
+                    <button class="icon-button" type="button" data-nav-close aria-label="Close navigation">
+                        <svg viewBox="0 0 24 24"><path d="m18.3 5.71-1.41-1.42L12 9.17 7.11 4.29 5.7 5.71 10.59 10.6 5.7 15.49l1.41 1.42L12 12.01l4.89 4.9 1.41-1.42-4.89-4.89 4.89-4.89Z"/></svg>
+                    </button>
+                </div>
+                <nav class="drawer-links" aria-label="Mobile navigation">
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="search.html" data-nav-link>Search</a>
+                    <a href="years.html" data-nav-link>Years</a>
+                    <a href="admin/index.html">Admin</a>
+                </nav>
+            </div>
+        </div>
+
+        <main class="main-shell" data-error-mount>
+            <section class="hero-slider" id="heroSlider" aria-label="Featured movies slider">
+                <div id="heroSlides"></div>
+                <div class="slider-dots" id="heroDots"></div>
+                <div class="slider-controls">
+                    <button class="slider-button" type="button" data-slide-prev aria-label="Previous slide">
+                        <svg viewBox="0 0 24 24"><path d="m15.41 7.41-1.41-1.41L8 12l6 6l1.41-1.41L10.83 12l4.58-4.59Z"/></svg>
+                    </button>
+                    <button class="slider-button" type="button" data-slide-next aria-label="Next slide">
+                        <svg viewBox="0 0 24 24"><path d="M8.59 16.59 13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41Z"/></svg>
+                    </button>
+                </div>
+            </section>
+
+            <section class="stats-strip" aria-label="Catalog stats">
+                <div class="stat-tile"><span class="stat-value" id="totalMovies">0</span><span class="stat-label">Movies</span></div>
+                <div class="stat-tile"><span class="stat-value" id="totalYears">0</span><span class="stat-label">Years</span></div>
+                <div class="stat-tile"><span class="stat-value" id="tamilCount">0</span><span class="stat-label">Tamil</span></div>
+                <div class="stat-tile"><span class="stat-value" id="hollywoodCount">0</span><span class="stat-label">Hollywood</span></div>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">Fresh Queue</p>
+                        <h2 class="section-title">Latest on Beast Movies</h2>
+                    </div>
+                    <a class="view-link" href="search.html">View all</a>
+                </div>
+                <div class="movie-row" id="latestMovies"></div>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">Browse Fast</p>
+                        <h2 class="section-title">Year collections</h2>
+                    </div>
+                    <a class="view-link" href="years.html">All years</a>
+                </div>
+                <div class="year-grid">
+                    <a class="year-tile" href="list.html?category=Tamil&year=2026"><strong>2026 Tamil</strong><span>New Tamil releases</span></a>
+                    <a class="year-tile" href="list.html?category=Tamil&year=2025"><strong>2025 Tamil</strong><span>Recent Tamil titles</span></a>
+                    <a class="year-tile" href="list.html?category=Hollywood&year=2026"><strong>2026 Hollywood</strong><span>Tamil dubbed picks</span></a>
+                    <a class="year-tile" href="list.html?category=Hollywood&year=2025"><strong>2025 Hollywood</strong><span>Hollywood collection</span></a>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">Tamil</p>
+                        <h2 class="section-title">2026 Tamil Movies</h2>
+                    </div>
+                    <a class="view-link" href="list.html?category=Tamil&year=2026">View all</a>
+                </div>
+                <div class="movie-row" id="tamilMovies"></div>
+            </section>
+
+            <section class="section">
+                <div class="section-header">
+                    <div>
+                        <p class="section-kicker">Dubbed</p>
+                        <h2 class="section-title">2025 Hollywood Movies</h2>
+                    </div>
+                    <a class="view-link" href="list.html?category=Hollywood&year=2025">View all</a>
+                </div>
+                <div class="movie-row" id="hollywoodMovies"></div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <span>Beast Movies</span>
+                <span>Pure HTML, CSS, and JavaScript streaming interface.</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

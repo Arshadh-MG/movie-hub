@@ -1,0 +1,13 @@
+{
+  "name": "beast-movies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beast Movies static site with a Node.js admin API for JSON data and uploads.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
